@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /admin
 
-Sitemap: https://betternaic.vercel.app/sitemap.xml
+Sitemap: https://betternaic.eirmonpaculan11.workers.dev/sitemap.xml

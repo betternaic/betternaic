@@ -10,7 +10,7 @@ Worker, `betternaic-api`, at `https://betternaic-api.eirmonpaculan11.workers.dev
 | Turnstile | report form, moderator sign-in | Cloudflare's bot check. The Worker verifies every token server-side (siteverify), and checks the hostname and the action (`report` or `login`). Widget `betternaic`, managed mode, allowed domain `betternaic.vercel.app` only. |
 | Rate limiting | Worker bindings in `wrangler.jsonc` | Per client IP: 3 reports/min, 5 sign-ins/min, 120 reads/min. |
 | Daily cap | D1 | At most 10 reports per IP per 24 hours, counted by an HMAC of the IP (the raw IP is never stored). The hash is cleared after 2 days. |
-| CORS / origin check | Worker | Only `https://betternaic.vercel.app` may call it from a browser; any write without that Origin gets 403. |
+| CORS / origin check | Worker | Only `https://betternaic.eirmonpaculan11.workers.dev` may call it from a browser; any write without that Origin gets 403. |
 | Input limits | Worker | JSON only, 8 KB max body, strict validation (`worker/src/lib.ts`), control characters stripped, honeypot field. |
 | Moderator auth | Worker + D1 | Personal access keys (32 random bytes). D1 stores only their SHA-256. Sign-in returns an HMAC-signed session token valid 8 hours, kept in `sessionStorage`. Deactivating a moderator revokes their sessions at once. |
 | Audit log | D1 `audit_log` | Every sign-in, report status change and announcement change. |
@@ -74,6 +74,6 @@ If the site moves (for example to `betternaic.org`), update together:
 
 1. `ALLOWED_ORIGINS` and `TURNSTILE_HOSTNAMES` in `worker/wrangler.jsonc`, then deploy
 2. the Turnstile widget's domains (Cloudflare dashboard, Turnstile)
-3. `connect-src` in `vercel.json` if the API host changes
+3. `connect-src` in `public/_headers` (and `vercel.json`, kept for rollback) if the API host changes
 4. `VITE_WEBSITE_URL` and `VITE_OG_IMAGE_URL` in `.env`, the canonical and `og:` tags
    in `index.html`, `public/robots.txt`, and `SITE` in `scripts/generate-sitemap.js`

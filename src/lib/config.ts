@@ -4,7 +4,7 @@ const env = import.meta.env;
 export const SITE = {
   name: env.VITE_SITE_NAME || 'BetterNaic',
   lgu: env.VITE_GOVERNMENT_NAME || 'Naic, Cavite',
-  url: (env.VITE_WEBSITE_URL || 'https://betternaic.vercel.app').replace(
+  url: (env.VITE_WEBSITE_URL || 'https://betternaic.eirmonpaculan11.workers.dev').replace(
     /\/$/,
     ''
   ),

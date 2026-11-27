@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.1 (2026-11-27)
+
+- Hosting moved from Vercel to Cloudflare Workers: the site is now at
+  https://betternaic.eirmonpaculan11.workers.dev (Vercel's free quota ran out).
+  Security headers moved from `vercel.json` to `public/_headers`.
+
 ## 0.3.0 (2026-11-03)
 
 Budget pages, adapted from the BetterGov.ph Transparency Portal (MIT).

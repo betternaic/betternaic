@@ -14,7 +14,8 @@
     "setup": "node scripts/setup-starter-kit.js",
     "generate-sitemap": "node scripts/generate-sitemap.js",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "deploy": "npm run build && npx wrangler@4 deploy"
   },
   "dependencies": {
     "@fontsource-variable/inter": "^5.3.0",

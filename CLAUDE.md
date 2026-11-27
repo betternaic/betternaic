@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 BetterNaic: volunteer-run community portal for Naic, Cavite. Live at
-https://betternaic.vercel.app. Built on the Local Government Website Starter Kit
+https://betternaic.eirmonpaculan11.workers.dev. Built on the Local Government Website Starter Kit
 (iyanski/betterlocalgov, CC0).
 
 ## Commands
@@ -10,7 +10,7 @@ https://betternaic.vercel.app. Built on the Local Government Website Starter Kit
 npm run dev            # frontend, localhost:5173 (talks to the local Worker)
 npm run build          # tsc -b + vite build + dist/sitemap.xml
 npm run lint
-vercel deploy --prod   # Vercel project riecodes-projects/betternaic
+npm run deploy         # build + Worker betternaic (static assets, wrangler.jsonc)
 
 cd worker
 npm run dev            # wrangler dev on :8787, needs .dev.vars (see .dev.vars.example)
