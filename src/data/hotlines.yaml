@@ -22,6 +22,18 @@ national:
     tel: '8888'
     note: 'Complaints about government services and red tape (Office of the President).'
 
+# Official Facebook pages for local advisories, checked 2026-12-10. Their
+# phone numbers are not copied here until confirmed with the office.
+pages:
+  - name: 'Naic MDRRMO'
+    url: 'https://www.facebook.com/naicmdrrmo'
+  - name: 'PNP Naic Municipal Police Station'
+    url: 'https://www.facebook.com/naicpnp'
+  - name: 'BFP Naic Fire Station'
+    url: 'https://www.facebook.com/BFPNAIC'
+  - name: 'Municipality of Naic'
+    url: 'https://www.facebook.com/MunicipalityofNaicOfficial'
+
 # Facilities in Naic. Addresses from public directories; confirm before going.
 facilities:
   - name: 'Naic Medicare Hospital'

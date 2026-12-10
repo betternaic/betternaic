@@ -40,6 +40,12 @@ export function GovernmentHub() {
             </Link>
           ))}
         </div>
+        <p className="container mx-auto mt-6 px-4 text-gray-800">
+          {t('gov.fb', 'News and advisories from the municipality:')}{' '}
+          <a href={naic.facebook.lgu} target="_blank" rel="noopener noreferrer" className="font-semibold text-primary-600 underline hover:text-primary-700">
+            {t('gov.fbLink', 'Municipality of Naic on Facebook')}
+          </a>
+        </p>
       </section>
     </>
   );
@@ -66,10 +72,17 @@ function OfficialCard({ o, role }: { o: Official; role?: string }) {
         {(o.party || o.note) && (
           <span className="block text-gray-700">{[o.party, o.note].filter(Boolean).join(' · ')}</span>
         )}
+        {o.facebook && (
+          <a href={o.facebook} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-primary-600 underline hover:text-primary-700">
+            Facebook page
+          </a>
+        )}
       </span>
     </li>
   );
 }
+
+const checkedDate = new Date(naic.facebook.checked).toLocaleDateString('en-PH', { dateStyle: 'long' });
 
 export function Officials() {
   const { t } = useTranslation();
@@ -108,6 +121,9 @@ export function Officials() {
           </div>
           <SourceNote {...o.source} />
           <p className="text-gray-700">
+            {t('officials.fbChecked', 'Official Facebook pages checked on')} {checkedDate}.
+          </p>
+          <p className="text-gray-700">
             {t('officials.contact', 'To reach an official, visit the Office of the Mayor or the Sangguniang Bayan at the Naic Municipal Hall, Poblacion.')}
           </p>
         </div>
@@ -138,6 +154,11 @@ export function Offices() {
                 <ul className="mt-3 list-disc space-y-1 pl-5 text-gray-800">
                   {office.handles.map(h => <li key={h}>{h}</li>)}
                 </ul>
+                {office.facebook && (
+                  <a href={office.facebook} target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center font-semibold text-primary-600 underline hover:text-primary-700">
+                    {t('offices.facebook', 'Official Facebook page')}
+                  </a>
+                )}
                 {office.services.length > 0 && (
                   <div className="mt-3 flex flex-wrap gap-2">
                     {office.services.map(s => (
@@ -151,6 +172,7 @@ export function Offices() {
             ))}
           </ul>
           <p className="mt-6 text-gray-700">
+            {t('offices.fbNote', 'Facebook pages checked on')} {checkedDate}.{' '}
             {t('offices.note', 'Office heads and direct phone numbers are not listed until they are confirmed with the municipality.')}{' '}
             <Link to="/report?category=correction&page=/government/offices" className="font-semibold text-primary-600 underline">
               {t('offices.help', 'Help us confirm them')}

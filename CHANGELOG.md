@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.4.0 (2026-12-10)
+
+Official Facebook pages, checked on 2026-12-10.
+
+- Officials: Facebook links for the Mayor and Vice Mayor.
+- Offices: links to the official pages of the Sangguniang Bayan, Civil
+  Registrar, BPLO, MSWDO, Rural Health Unit and MDRRMO.
+- Government: link to the Municipality of Naic page.
+- Emergency: "Local advisories on Facebook" with the MDRRMO, PNP Naic and BFP
+  Naic pages.
+- Councilor Cesar Ryan G. Nazareno's name corrected, per the Sangguniang
+  Bayan's own site (sbnaic.com), which is now the officials source.
+
 ## 0.3.3 (2026-12-10)
 
 - Emergency: each health and safety facility has a "Get directions" map link.

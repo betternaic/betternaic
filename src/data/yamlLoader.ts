@@ -68,6 +68,7 @@ export interface Official {
   name: string;
   party?: string;
   note?: string;
+  facebook?: string;
 }
 
 export interface Barangay {
@@ -107,6 +108,7 @@ export interface NaicData {
     exOfficio: Official[];
     congress: Official;
   };
+  facebook: { checked: string; lgu: string; source: string };
   barangaysSource: Source;
   barangays: Barangay[];
   floodAffected2018: string[];
@@ -154,6 +156,7 @@ export interface Hotline {
 export interface HotlinesData {
   national: Hotline[];
   facilities: { name: string; kind: string; address: string; source: string }[];
+  pages: { name: string; url: string }[];
   preparedness: Record<'before' | 'during' | 'after' | 'goBag', string[]>;
 }
 
@@ -162,6 +165,7 @@ export interface Office {
   short: string;
   handles: string[];
   services: string[];
+  facebook?: string;
 }
 
 export const naic = yaml.load(naicYaml) as NaicData;

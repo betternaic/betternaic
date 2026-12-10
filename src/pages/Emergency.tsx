@@ -53,6 +53,20 @@ export default function Emergency() {
             </p>
           </div>
 
+          <h2 className="mb-2 mt-10 text-xl font-bold text-gray-900">{t('emergency.pagesTitle', 'Local advisories on Facebook')}</h2>
+          <p className="text-gray-700">
+            {t('emergency.pagesText', 'Official pages that post flood, typhoon and road updates for Naic. Not monitored for emergencies: call 911.')}
+          </p>
+          <ul className="mt-3 flex flex-wrap gap-x-8">
+            {hotlines.pages.map(p => (
+              <li key={p.url}>
+                <a href={p.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-11 items-center font-semibold text-primary-600 underline hover:text-primary-700">
+                  {p.name}
+                </a>
+              </li>
+            ))}
+          </ul>
+
           <h2 className="mb-4 mt-10 flex items-center gap-2 text-xl font-bold text-gray-900">
             <Building2 className="h-6 w-6 text-primary-500" aria-hidden />
             {t('emergency.facilities', 'Health and safety facilities in Naic')}

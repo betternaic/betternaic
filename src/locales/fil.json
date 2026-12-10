@@ -96,6 +96,8 @@
     "confirm": "May alam kang official na numero? Ipadala kasama ang pinagkunan.",
     "facilities": "Mga pasilidad pangkalusugan at pangkaligtasan sa Naic",
     "directions": "Paano pumunta",
+    "pagesTitle": "Local na abiso sa Facebook",
+    "pagesText": "Mga official page na nagpo-post ng update sa baha, bagyo at kalsada sa Naic. Hindi ito binabantayan para sa emergency: tumawag sa 911.",
     "facilitiesNote": "Galing sa public directories ang mga address. I-confirm bago pumunta, at tumawag sa 911 kapag emergency.",
     "prepTitle": "Baha at bagyo: ano ang gagawin",
     "before": "Bago",
@@ -147,7 +149,9 @@
   },
   "gov": {
     "title": "Gobyerno ng Naic",
-    "subtitle": "Ang Naic ay first-class na munisipyo sa Cavite, pinamumunuan ng nahalal na Mayor, Vice Mayor at Sangguniang Bayan."
+    "subtitle": "Ang Naic ay first-class na munisipyo sa Cavite, pinamumunuan ng nahalal na Mayor, Vice Mayor at Sangguniang Bayan.",
+    "fb": "Balita at abiso mula sa munisipyo:",
+    "fbLink": "Municipality of Naic sa Facebook"
   },
   "officials": {
     "title": "Mga nahalal na opisyal",
@@ -156,6 +160,7 @@
     "sb": "Sangguniang Bayan (konseho ng bayan)",
     "sbText": "Walong konsehal na nahalal at-large, hindi naka-ayos ayon sa boto, at dalawang ex-officio. Ang Vice Mayor ang namumuno.",
     "congress": "Sa Kongreso",
+    "fbChecked": "Na-check ang official Facebook pages noong",
     "contact": "Para makausap ang isang opisyal, pumunta sa Office of the Mayor o sa Sangguniang Bayan sa Munisipyo ng Naic, Poblacion."
   },
   "offices": {
@@ -163,6 +168,8 @@
     "subtitle": "Karamihan ng opisina ay nasa Munisipyo ng Naic sa Poblacion, bukas tuwing weekdays sa oras ng gobyerno. I-confirm ang schedule bago pumunta.",
     "guides": "Mga kaugnay na gabay",
     "more": "Iba pa",
+    "facebook": "Official Facebook page",
+    "fbNote": "Na-check ang Facebook pages noong",
     "note": "Hindi muna nakalista ang mga hepe ng opisina at direct numbers hangga't hindi na-confirm sa munisipyo.",
     "help": "Tulungan kaming i-confirm"
   },

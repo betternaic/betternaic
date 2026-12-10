@@ -1,6 +1,8 @@
 # Municipal offices and what each one handles. Office functions follow the
 # Local Government Code (RA 7160) and the national programs each office runs.
 # Office heads and direct lines are not listed until confirmed with the LGU.
+# facebook: the office's own page, checked 2026-12-10 (BPLO, MHO and MDRRMO are
+# followed by the Municipality of Naic page; SB links its site sbnaic.com).
 
 offices:
   - name: 'Office of the Municipal Mayor'
@@ -13,6 +15,7 @@ offices:
 
   - name: 'Sangguniang Bayan (Office of the Vice Mayor)'
     short: 'SB'
+    facebook: 'https://www.facebook.com/profile.php?id=61577737678776'
     handles:
       - 'Municipal ordinances and resolutions'
       - 'Approval of the annual budget'
@@ -21,6 +24,7 @@ offices:
 
   - name: 'Municipal Civil Registrar'
     short: 'MCR'
+    facebook: 'https://www.facebook.com/mcrnaiccavite'
     handles:
       - 'Registration of births, marriages and deaths in Naic'
       - 'Certified copies of local civil registry records'
@@ -30,6 +34,7 @@ offices:
 
   - name: 'Business Permits and Licensing Office'
     short: 'BPLO'
+    facebook: 'https://www.facebook.com/BPLONaic'
     handles:
       - "New business permits (Mayor's permit)"
       - 'Annual renewal, due within the first 20 days of January'
@@ -67,6 +72,7 @@ offices:
 
   - name: 'Municipal Social Welfare and Development Office'
     short: 'MSWDO'
+    facebook: 'https://www.facebook.com/naic.mswdo'
     handles:
       - 'Senior citizen, PWD and solo parent IDs'
       - 'Assistance to Individuals in Crisis Situations (AICS)'
@@ -75,6 +81,7 @@ offices:
 
   - name: 'Municipal Health Office / Rural Health Unit'
     short: 'MHO'
+    facebook: 'https://www.facebook.com/naicMHO'
     handles:
       - 'Consultations, immunization and maternal care'
       - 'TB-DOTS, family planning and disease surveillance'
@@ -91,6 +98,7 @@ offices:
 
   - name: 'Municipal Disaster Risk Reduction and Management Office'
     short: 'MDRRMO'
+    facebook: 'https://www.facebook.com/naicmdrrmo'
     handles:
       - 'Rescue and emergency response'
       - 'Evacuation centers and early warning'

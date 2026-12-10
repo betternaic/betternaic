@@ -42,19 +42,24 @@ populationSource:
 # Elected May 12, 2025; term runs to June 30, 2028.
 officials:
   term: '2025–2028'
+  # Council names checked against the Sangguniang Bayan's own site on
+  # 2026-12-10 (linked from its Facebook page). Parties from the 2025 results.
   source:
-    label: 'GMA News Eleksyon 2025 results, Rappler, and the Naic article on Wikipedia'
-    url: 'https://en.wikipedia.org/wiki/Naic#Elected_officials'
+    label: 'Sangguniang Bayan ng Naic (SB members), GMA News Eleksyon 2025 results, and Wikipedia'
+    url: 'https://sbnaic.com/officials'
   executive:
     - position: 'Municipal Mayor'
       name: 'Rommel Anthony V. Magbitang'
       party: 'UNIDO'
+      # Followed by the Municipality of Naic page; confirmed by a Naic resident.
+      facebook: 'https://www.facebook.com/RommelKennethMagbitang'
     - position: 'Vice Mayor'
       name: 'Jacinta Maria D. Remulla'
       party: 'NPC'
       note: 'Presiding officer of the Sangguniang Bayan'
+      facebook: 'https://www.facebook.com/jacintaremulla'
   councilors:
-    - { name: 'Florencio B. Nazareno', party: 'NPC' }
+    - { name: 'Cesar Ryan G. Nazareno', party: 'NPC' }
     - { name: 'Ryan O. Flores', party: 'UNIDO' }
     - { name: 'Rodrigo A. Castillo', party: 'UNIDO' }
     - { name: 'Bonifacio M. Atienza Jr.', party: 'NPC' }
@@ -68,6 +73,13 @@ officials:
   congress:
     position: "Representative, Cavite's 8th District"
     name: 'Aniela Bianca Tolentino'
+
+# Official Facebook page of the LGU: confirmed by a Naic resident and by the
+# office pages it follows (BPLO, RHU, MDRRMO). Office pages are in offices.yaml.
+facebook:
+  checked: '2026-12-10'
+  lgu: 'https://www.facebook.com/MunicipalityofNaicOfficial'
+  source: 'https://www.facebook.com/MunicipalityofNaicOfficial/following'
 
 # PSA 2015 and 2020 census by barangay. Per-barangay 2024 counts are not
 # published in a source we could verify yet.
