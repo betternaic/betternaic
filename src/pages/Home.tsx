@@ -188,9 +188,9 @@ function Discover() {
         </p>
         <dl className="mt-6 flex flex-wrap gap-x-10 gap-y-3">
           {facts.map(([value, label]) => (
-            <div key={label}>
-              <dd className="text-2xl font-bold text-gray-900">{value}</dd>
+            <div key={label} className="flex flex-col-reverse">
               <dt className="text-gray-700">{label}</dt>
+              <dd className="text-2xl font-bold text-gray-900">{value}</dd>
             </div>
           ))}
         </dl>

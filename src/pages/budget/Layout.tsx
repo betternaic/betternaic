@@ -64,7 +64,7 @@ export default function BudgetLayout() {
             {t('budget.source', 'Data from the')} <External href="https://budget.bettergov.ph/docs">BetterGov.ph Budget API</External>
             {meta && <> · {t('budget.built', 'built')} {date(meta.built_at)}</>}.{' '}
             {t('budget.credit', 'These pages are adapted from the')} <External href={SOURCE_CODE_URL}>BetterGov.ph Transparency Portal</External>{' '}
-            {t('budget.license', '(MIT licence, © 2026 BetterGov.ph).')}
+            {t('budget.license', '(MIT license, © 2026 BetterGov.ph).')}
           </p>
           {meta && <p className="text-base">{meta.notice}</p>}
         </div>

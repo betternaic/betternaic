@@ -95,6 +95,7 @@
     "localText": "Ipo-post lang namin ang local numbers ng MDRRMO, pulis, bumbero at Munisipyo kapag na-confirm na mismo sa opisina. Mas delikado ang maling emergency number kaysa wala. Habang wala pa, gamitin ang 911.",
     "confirm": "May alam kang official na numero? Ipadala kasama ang pinagkunan.",
     "facilities": "Mga pasilidad pangkalusugan at pangkaligtasan sa Naic",
+    "directions": "Paano pumunta",
     "facilitiesNote": "Galing sa public directories ang mga address. I-confirm bago pumunta, at tumawag sa 911 kapag emergency.",
     "prepTitle": "Baha at bagyo: ano ang gagawin",
     "before": "Bago",
@@ -226,7 +227,7 @@
     "source": "Data mula sa",
     "built": "ginawa noong",
     "credit": "Hango ang mga page na ito sa",
-    "license": "(MIT licence, © 2026 BetterGov.ph)."
+    "license": "(MIT license, © 2026 BetterGov.ph)."
   },
   "tourism": {
     "title": "Mga pasyalan sa Naic",

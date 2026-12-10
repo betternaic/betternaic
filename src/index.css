@@ -101,6 +101,10 @@ html.large-text main a:not([class*='rounded']) {
     0 0 0 3px var(--color-accent-400),
     0 0 0 6px #0b0c0c;
 }
+/* Tell screen reader users a link opens a new tab, without visible text. */
+a[target='_blank']::after {
+  content: '' / ' (opens in a new tab)';
+}
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

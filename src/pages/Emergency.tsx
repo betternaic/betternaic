@@ -63,6 +63,14 @@ export default function Emergency() {
                 <p className="text-gray-800">{f.kind}</p>
                 <p className="mt-1 font-semibold text-gray-900">{f.name}</p>
                 <p className="mt-1 text-gray-800">{f.address}</p>
+                <a
+                  href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${f.name}, ${f.address}, Naic, Cavite`)}`}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2 inline-flex min-h-11 items-center font-semibold text-primary-600 underline"
+                >
+                  {t('emergency.directions', 'Get directions')}
+                </a>
               </li>
             ))}
           </ul>

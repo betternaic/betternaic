@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.3 (2026-12-10)
+
+- Emergency: each health and safety facility has a "Get directions" map link.
+- Screen readers now hear "opens in a new tab" on links that open one.
+- Home: the "About Naic" facts are a valid definition list (label, then value).
+- "MIT license" spelled the same way everywhere.
+
 ## 0.3.2 (2026-12-10)
 
 - The site now lives at https://betternaic.org (`www` redirects to it). The old

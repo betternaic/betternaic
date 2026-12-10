@@ -156,7 +156,7 @@ function AboutView({ scope, overview }: { scope: ScopeResult; overview: Overview
       <section className="mt-12 rounded-lg border border-gray-200 p-6" aria-labelledby="b-h">
         <h2 id="b-h" className={h2}>Run pages like these for your town</h2>
         <p className="mt-2 text-gray-800">
-          These pages are adapted from the BetterGov.ph Transparency Portal, open source under the MIT licence. Fork it, pick your
+          These pages are adapted from the BetterGov.ph Transparency Portal, open source under the MIT license. Fork it, pick your
           province, city, municipality or DPWH district office, and deploy it anywhere: it needs no database.{' '}
           <External href={SOURCE_CODE_URL}>Source code</External>
         </p>
