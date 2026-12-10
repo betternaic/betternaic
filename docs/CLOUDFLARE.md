@@ -7,10 +7,10 @@ Worker, `betternaic-api`, at `https://betternaic-api.eirmonpaculan11.workers.dev
 
 | Layer | Where | What it does |
 | --- | --- | --- |
-| Turnstile | report form, moderator sign-in | Cloudflare's bot check. The Worker verifies every token server-side (siteverify), and checks the hostname and the action (`report` or `login`). Widget `betternaic`, managed mode, allowed domain `betternaic.vercel.app` only. |
+| Turnstile | report form, moderator sign-in | Cloudflare's bot check. The Worker verifies every token server-side (siteverify), and checks the hostname and the action (`report` or `login`). Widget `betternaic`, managed mode, allowed domains `betternaic.org`, the `workers.dev` address and `betternaic.vercel.app`. |
 | Rate limiting | Worker bindings in `wrangler.jsonc` | Per client IP: 3 reports/min, 5 sign-ins/min, 120 reads/min. |
 | Daily cap | D1 | At most 10 reports per IP per 24 hours, counted by an HMAC of the IP (the raw IP is never stored). The hash is cleared after 2 days. |
-| CORS / origin check | Worker | Only `https://betternaic.eirmonpaculan11.workers.dev` may call it from a browser; any write without that Origin gets 403. |
+| CORS / origin check | Worker | Only the origins in `ALLOWED_ORIGINS` (`https://betternaic.org` and the rollback hosts) may call it from a browser; any write without that Origin gets 403. |
 | Input limits | Worker | JSON only, 8 KB max body, strict validation (`worker/src/lib.ts`), control characters stripped, honeypot field. |
 | Moderator auth | Worker + D1 | Personal access keys (32 random bytes). D1 stores only their SHA-256. Sign-in returns an HMAC-signed session token valid 8 hours, kept in `sessionStorage`. Deactivating a moderator revokes their sessions at once. |
 | Audit log | D1 `audit_log` | Every sign-in, report status change and announcement change. |
@@ -22,9 +22,9 @@ Worker, `betternaic-api`, at `https://betternaic-api.eirmonpaculan11.workers.dev
 Not used, and why:
 
 - **WAF custom rules, Bot Fight Mode, Cloudflare Access:** these need a domain
-  (zone) on Cloudflare. With `vercel.app` and `workers.dev` there is no zone. If
-  the project moves to `betternaic.org` on Cloudflare, put Access in front of the
-  admin API and add WAF rate rules.
+  (zone) on Cloudflare. `betternaic.org` is now such a zone, but the API is still on
+  `workers.dev`. To use them, move the API to a `betternaic.org` hostname, put
+  Access in front of the admin API and add WAF rate rules.
 - **Proxying the API through Vercel:** the Worker would then see Vercel's IPs, and
   per-IP rate limiting would stop working. The browser calls the Worker directly.
 
@@ -70,7 +70,8 @@ npx wrangler d1 time-travel info betternaic                  # point-in-time res
 
 ## Changing the site domain
 
-If the site moves (for example to `betternaic.org`), update together:
+The site is at `betternaic.org` (custom domain in `wrangler.jsonc`; `www` is a
+proxied placeholder record plus a zone redirect rule). If it moves, update together:
 
 1. `ALLOWED_ORIGINS` and `TURNSTILE_HOSTNAMES` in `worker/wrangler.jsonc`, then deploy
 2. the Turnstile widget's domains (Cloudflare dashboard, Turnstile)

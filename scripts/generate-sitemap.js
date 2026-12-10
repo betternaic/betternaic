@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 import * as yaml from 'js-yaml';
 
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
-const SITE = 'https://betternaic.eirmonpaculan11.workers.dev';
+const SITE = 'https://betternaic.org';
 
 const staticRoutes = [
   '/',

@@ -1,7 +1,7 @@
 # CLAUDE.md
 
 BetterNaic: volunteer-run community portal for Naic, Cavite. Live at
-https://betternaic.eirmonpaculan11.workers.dev. Built on the Local Government Website Starter Kit
+https://betternaic.org. Built on the Local Government Website Starter Kit
 (iyanski/betterlocalgov, CC0).
 
 ## Commands

@@ -29,8 +29,8 @@
   "vars": {
     // Production only. .dev.vars adds http://localhost:5173 for wrangler dev.
     // vercel.app stays while that project is kept as a rollback.
-    "ALLOWED_ORIGINS": "https://betternaic.eirmonpaculan11.workers.dev, https://betternaic.vercel.app",
-    "TURNSTILE_HOSTNAMES": "betternaic.eirmonpaculan11.workers.dev, betternaic.vercel.app",
+    "ALLOWED_ORIGINS": "https://betternaic.org, https://betternaic.eirmonpaculan11.workers.dev, https://betternaic.vercel.app",
+    "TURNSTILE_HOSTNAMES": "betternaic.org, betternaic.eirmonpaculan11.workers.dev, betternaic.vercel.app",
     "SESSION_HOURS": "8"
   }
 

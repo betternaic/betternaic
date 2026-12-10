@@ -3,6 +3,8 @@
   "name": "betternaic",
   "compatibility_date": "2026-11-01",
   "workers_dev": true,
+  // www.betternaic.org is a zone redirect rule to the apex, not a Worker route.
+  "routes": [{ "pattern": "betternaic.org", "custom_domain": true }],
   "preview_urls": false,
   // Static SPA: unknown paths get index.html (the vercel.json rewrite).
   // Security headers live in public/_headers.

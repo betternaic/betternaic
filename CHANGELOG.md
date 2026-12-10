@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.2 (2026-12-10)
+
+- The site now lives at https://betternaic.org (`www` redirects to it). The old
+  `workers.dev` address keeps working.
+
 ## 0.3.1 (2026-11-27)
 
 - Hosting moved from Vercel to Cloudflare Workers: the site is now at

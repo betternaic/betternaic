@@ -3,7 +3,7 @@
 A volunteer-run, open-source community portal for **Naic, Cavite**, part of the
 [BetterGov.ph LGU Directory](https://lgu.bettergov.ph).
 
-**Live:** https://betternaic.eirmonpaculan11.workers.dev
+**Live:** https://betternaic.org
 
 > Not an official website of the Municipality of Naic. For official transactions,
 > go to the Municipal Hall or the office concerned.
@@ -56,7 +56,7 @@ the office itself. A wrong number is worse than none.
 | Part | What |
 | --- | --- |
 | Frontend | React 19, TypeScript, Vite, Tailwind CSS 4, React Router, i18next, YAML + Markdown content |
-| Hosting | Cloudflare Workers static assets (`betternaic.eirmonpaculan11.workers.dev`), with CSP and security headers in `public/_headers` (`vercel.json` kept for rollback) |
+| Hosting | Cloudflare Workers static assets (`betternaic.org`), with CSP and security headers in `public/_headers` (`vercel.json` kept for rollback) |
 | API | Cloudflare Worker `betternaic-api` (`worker/`) |
 | Data | Cloudflare D1 (`betternaic`, APAC) |
 | Bot protection | Cloudflare Turnstile |
@@ -110,7 +110,7 @@ The Vercel project is also connected to this GitHub repository, so pushes to
 ## Contributing
 
 Corrections are the most useful contribution: use the
-[report form](https://betternaic.eirmonpaculan11.workers.dev/report) or open an issue or pull
+[report form](https://betternaic.org/report) or open an issue or pull
 request. Please cite a public source for any fact you add.
 
 ## License
